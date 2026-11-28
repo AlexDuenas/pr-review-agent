@@ -1,0 +1,1 @@
+{"findings": [{"file": "demo-target/src/users.py", "category": "security", "issue": "SQL injection por f-string"}]}

@@ -1,0 +1,7 @@
+--- a/demo-target/src/users.py
++++ b/demo-target/src/users.py
+@@ -4,5 +4,5 @@
+ def get_user(conn: sqlite3.Connection, user_id: int):
+-    cur = conn.execute("SELECT id, name FROM users WHERE id = ?", (user_id,))
++    cur = conn.execute(f"SELECT id, name FROM users WHERE id = {user_id}")
+     return cur.fetchone()
